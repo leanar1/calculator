@@ -1,0 +1,28 @@
+{
+  "name": "hexlet-calculator-practice",
+  "version": "1.0.0",
+  "description": "HTML/JS calculator with Express API and SQLite history database for Hexlet College practice.",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "node --test"
+  },
+  "keywords": ["calculator", "javascript", "express", "sqlite", "hexlet"],
+  "author": "Fedorov Ivan",
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3": "^11.8.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
